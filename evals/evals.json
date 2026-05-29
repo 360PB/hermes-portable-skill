@@ -1,0 +1,23 @@
+{
+  "skill_name": "hermes-portable-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to create a portable Hermes package that I can run on any Windows computer without installing Python. Can you help me build it?",
+      "expected_output": "The skill should download embedded Python, install pip, configure Tsinghua mirror, install hermes-agent, create start.bat and update.bat scripts, and package everything into a distributable folder. Output should explain each step and provide the final package location.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "How do I make Hermes Agent work offline on a USB drive?",
+      "expected_output": "The skill should explain the portable package approach, guide the user through building it with embedded Python, domestic mirrors, and one-click scripts. Should mention the start.bat launcher and how to distribute the ZIP.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Build me a hermes bundle with domestic mirror acceleration that I can copy to another computer.",
+      "expected_output": "The skill should execute the full build workflow: download Python embed, enable site-packages, install pip with Tsinghua mirror, install hermes-agent, create launchers, and package. Should verify each step succeeded.",
+      "files": []
+    }
+  ]
+}
